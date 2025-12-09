@@ -1,10 +1,15 @@
 package main
 
-import "github.com/balatsanandrey25/ms_oauth/internal/config"
+import (
+	"fmt"
+
+	"github.com/balatsanandrey25/ms_oauth/internal/config"
+)
 
 func main() {
 	// TODO: иницализировать объект конфига
-	_ = config.MustLoad()
+	cfg := config.MustLoad()
+	fmt.Println(cfg)
 	// cfg := config.MustLoad()
 	// TODO: Инициализация логгера(slog)
 	// TODO: инициализировать приложение (app)

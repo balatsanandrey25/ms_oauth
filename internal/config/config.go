@@ -12,12 +12,12 @@ import (
 type Config struct {
 	Env         string        `yaml:"env" env-default:"local"`
 	StoragePath string        `yaml:"storage_path" env-required:"./data"`
-	TokenTTL    time.Duration `yaml:"tokenTTL"env-required: "true"`
+	TokenTTL    time.Duration `yaml:"tokenTTL" env-required:"true"`
 	GRPC        GRPCConfig    `yaml:"grpc"`
 }
 type GRPCConfig struct {
-	port    int           `yaml:"port"`
-	timeout time.Duration `yaml:"timeout"`
+	Port    int           `yaml:"port"`
+	Timeout time.Duration `yaml:"timeout"`
 }
 
 // название функции Mast принято в случае, когда функция не отдаёт ошибку, а вызывает панику
